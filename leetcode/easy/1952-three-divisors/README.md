@@ -40,12 +40,14 @@ Explantion: 4 has three divisors: 1, 2, and 4.
 
 **Language:** Java  
 **Runtime:** 1 ms (beats 82.76%)  
-**Memory:** 41.9 MB (beats 18.90%)  
-**Submitted:** 2026-12-31T08:33:09.571Z  
+**Memory:** 41.9 MB (beats 8.38%)  
+**Submitted:** 2026-12-31T08:40:52.346Z  
 
 ```java
 class Solution {
     public boolean isThree(int n) {
+        if(n%2==0 && n>4)
+        return false;
         int count = 0;
         for(int i = 1; i<=n;i++){
 if(n%i==0)
