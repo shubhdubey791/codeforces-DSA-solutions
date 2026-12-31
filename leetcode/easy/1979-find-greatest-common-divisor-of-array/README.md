@@ -59,8 +59,8 @@ The greatest common divisor of 3 and 3 is 3.
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 44.9 MB (beats 8.77%)  
-**Submitted:** 2026-12-31T15:36:36.934Z  
+**Memory:** 44.9 MB (beats 12.85%)  
+**Submitted:** 2026-12-31T15:39:11.735Z  
 
 ```java
 class Solution {
